@@ -68,12 +68,17 @@ self-preference) and adapters for Inspect, DeepEval, Promptfoo and MLflow.
 
 ### Tools I use
 
-| Area | Tools |
-|---|---|
-| Languages and ML | Python, PyTorch, Keras, NumPy, SciPy |
-| LLM apps | LangChain, LiteLLM, OpenAI, RAG (FAISS), MCP |
-| Evaluation and observability | judge-checker, Langfuse |
-| Serving and data | FastAPI, Streamlit, Docker, Databricks, pydantic |
+**Languages and ML**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?logo=keras&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)
+
+**LLM apps**<br>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white) ![LiteLLM](https://img.shields.io/badge/LiteLLM-4B5563) ![OpenAI](https://img.shields.io/badge/OpenAI-412991) ![FAISS](https://img.shields.io/badge/FAISS-0467DF?logo=meta&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+
+**Evaluation and observability**<br>
+![judge-checker](https://img.shields.io/badge/judge--checker-2E7D32) ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A)
+
+**Serving and data**<br>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white) ![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white) ![pydantic](https://img.shields.io/badge/pydantic-E92063?logo=pydantic&logoColor=white)
 
 ### Get in touch
 
