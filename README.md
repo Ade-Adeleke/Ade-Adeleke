@@ -68,8 +68,12 @@ self-preference) and adapters for Inspect, DeepEval, Promptfoo and MLflow.
 
 ### Tools I use
 
-Python · PyTorch · Keras · LangChain · LiteLLM · OpenAI · RAG (FAISS) · MCP · FastAPI ·
-Streamlit · Langfuse · Docker · Databricks · NumPy · SciPy · pydantic
+| Area | Tools |
+|---|---|
+| Languages and ML | Python, PyTorch, Keras, NumPy, SciPy |
+| LLM apps | LangChain, LiteLLM, OpenAI, RAG (FAISS), MCP |
+| Evaluation and observability | judge-checker, Langfuse |
+| Serving and data | FastAPI, Streamlit, Docker, Databricks, pydantic |
 
 ### Get in touch
 
